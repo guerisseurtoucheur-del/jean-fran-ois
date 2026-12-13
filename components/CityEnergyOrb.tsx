@@ -24,11 +24,11 @@ function EnergyOrb() {
           distort={0.4} // Level of distortion
           speed={2} // Speed of the distortion animation
           roughness={0.2}
-          metalness={0.8}
+          metalness={0.3}
           clearcoat={1}
           clearcoatRoughness={0.1}
-          emissive="#b45334" // Warm inner glow
-          emissiveIntensity={0.5}
+          emissive="#4a6741"
+          emissiveIntensity={0.3}
           wireframe={true}
         />
       </Sphere>
@@ -49,11 +49,11 @@ function InnerGlow() {
   return (
     <Sphere ref={meshRef} args={[1, 32, 32]}>
       <meshStandardMaterial
-        color="#ffffff"
-        emissive="#ffffff"
-        emissiveIntensity={2}
+        color="#c9a962"
+        emissive="#c9a962"
+        emissiveIntensity={0.4}
         transparent
-        opacity={0.3}
+        opacity={0.15}
       />
     </Sphere>
   )
@@ -61,12 +61,8 @@ function InnerGlow() {
 
 export default function CityEnergyOrb() {
   return (
-    <div className="absolute inset-0 w-full h-full -z-10 bg-[#0a0a0a]">
-      {/* Background ambient glow */}
-      <div className="absolute inset-0 bg-gradient-to-br from-[#1a1510] via-[#0a0a0a] to-[#14100c] opacity-80" />
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-[#c9a962] rounded-full blur-[150px] opacity-10 mix-blend-screen" />
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[400px] h-[400px] bg-[#b45334] rounded-full blur-[120px] opacity-20 mix-blend-screen" />
-      
+    <div className="absolute inset-0 w-full h-full -z-10 bg-gradient-to-br from-[#faf8f5] via-[#f5f0e8] to-[#faf8f5]">
+      <div className="absolute inset-0 opacity-25">
       <Canvas camera={{ position: [0, 0, 5], fov: 45 }}>
         <ambientLight intensity={0.5} />
         <directionalLight position={[10, 10, 10]} intensity={2} color="#ffffff" />
@@ -77,6 +73,7 @@ export default function CityEnergyOrb() {
         
         <Environment preset="city" />
       </Canvas>
+      </div>
     </div>
   )
 }

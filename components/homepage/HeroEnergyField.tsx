@@ -57,11 +57,11 @@ function Particles() {
       <Points ref={ref} positions={positions} stride={3} frustumCulled={false}>
         <PointMaterial
           transparent
-          color="#c9a962"
+          color="#8a63b8"
           size={0.05}
           sizeAttenuation={true}
           depthWrite={false}
-          blending={THREE.AdditiveBlending}
+          opacity={0.6}
         />
       </Points>
     </group>
@@ -83,10 +83,9 @@ function EtherealGlow() {
     <mesh ref={meshRef}>
       <sphereGeometry args={[2, 32, 32]} />
       <meshBasicMaterial 
-        color="#c9a962" 
+        color="#2f8a85" 
         transparent 
-        opacity={0.05} 
-        blending={THREE.AdditiveBlending} 
+        opacity={0.3} 
         wireframe
       />
     </mesh>
@@ -95,16 +94,12 @@ function EtherealGlow() {
 
 export default function HeroEnergyField() {
   return (
-    <div className="absolute inset-0 z-0 bg-[#0a0a0a]">
-      {/* Background gradients to blend with the rest of the dark site */}
-      <div className="absolute inset-0 bg-gradient-to-b from-transparent via-[#0a0a0a]/50 to-[#0a0a0a] z-10 pointer-events-none" />
-      <div className="absolute top-0 left-0 right-0 h-32 bg-gradient-to-b from-[#0a0a0a] to-transparent z-10 pointer-events-none" />
-      
-      {/* Center glowing orb effect using pure CSS */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-[#c9a962] rounded-full blur-[150px] opacity-10 mix-blend-screen z-0 pointer-events-none" />
+    <div className="absolute inset-0 z-0 bg-[#faf8f5]">
+      {/* Fade into the cream sections below */}
+      <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-[#faf8f5] z-10 pointer-events-none" />
       
       <Canvas camera={{ position: [0, 0, 10], fov: 60 }}>
-        <fog attach="fog" args={['#0a0a0a', 5, 20]} />
+        <fog attach="fog" args={['#faf8f5', 5, 20]} />
         <ambientLight intensity={0.5} />
         <Particles />
         <EtherealGlow />

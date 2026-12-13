@@ -440,8 +440,8 @@ const IntegratedChatbot: React.FC = () => {
   };
 
   return (
-    <div className="flex flex-col h-full bg-white/10 backdrop-blur-xl border border-white/20 rounded-3xl overflow-hidden shadow-2xl">
-      <div className="p-4 sm:p-6 bg-[#c9a962]/80 backdrop-blur-md text-white flex items-center gap-3">
+    <div className="flex flex-col h-full bg-[#faf8f5] border border-[#4a6741]/15 rounded-3xl overflow-hidden shadow-xl">
+      <div className="p-4 sm:p-6 bg-[#4a6741] text-[#faf8f5] flex items-center gap-3">
         <Globe size={20} className="animate-pulse" />
         <div>
           <p className="font-serif font-bold text-sm sm:text-base">Assistant Jean-François</p>
@@ -452,31 +452,31 @@ const IntegratedChatbot: React.FC = () => {
       <div className="flex-1 overflow-y-auto p-4 space-y-4" ref={scrollRef}>
         {messages.map((m, i) => (
           <div key={i} className={`flex ${m.role === 'user' ? 'justify-end' : 'justify-start'}`}>
-            <div className={`max-w-[85%] p-3 rounded-2xl text-sm leading-relaxed whitespace-pre-line ${m.role === 'user' ? 'bg-[#c9a962] text-stone-900 rounded-br-none font-medium shadow-md' : 'bg-white/20 text-white rounded-bl-none border border-white/10 shadow-sm'}`}>
+            <div className={`max-w-[85%] p-3 rounded-2xl text-sm leading-relaxed whitespace-pre-line ${m.role === 'user' ? 'bg-[#4a6741] text-[#faf8f5] rounded-br-none font-medium shadow-md' : 'bg-[#f5f0e8] text-[#3d3630] rounded-bl-none border border-[#3d3630]/5 shadow-sm'}`}>
               {m.text}
             </div>
           </div>
         ))}
         {loading && (
-          <div className="flex items-center gap-2 text-white/50 text-xs">
+          <div className="flex items-center gap-2 text-[#6b6259] text-xs">
             <Loader2 size={12} className="animate-spin" />
             <span className="italic">Jean-François réfléchit...</span>
           </div>
         )}
       </div>
 
-      <div className="p-3 bg-white/5 border-t border-white/10">
+      <div className="p-3 bg-[#f5f0e8] border-t border-[#4a6741]/10">
         <form onSubmit={handleSend} className="flex gap-2">
           <input 
             value={input} 
             onChange={(e) => setInput(e.target.value)} 
             placeholder="Votre question..." 
-            className="flex-1 bg-white/10 border border-white/20 rounded-xl px-4 py-3 text-white placeholder-white/50 focus:outline-none focus:border-[#c9a962] text-sm" 
+            className="flex-1 bg-[#faf8f5] border border-[#4a6741]/20 rounded-xl px-4 py-3 text-[#3d3630] placeholder-[#9a918a] focus:outline-none focus:border-[#4a6741] text-sm" 
           />
           <button 
             type="submit"
             disabled={loading} 
-            className="w-12 flex-shrink-0 bg-[#c9a962] text-stone-900 rounded-xl flex items-center justify-center hover:bg-[#b59858] transition-colors disabled:opacity-50"
+            className="w-12 flex-shrink-0 bg-[#4a6741] text-[#faf8f5] rounded-xl flex items-center justify-center hover:bg-[#3a5233] transition-colors disabled:opacity-50"
           >
             {loading ? <Loader2 size={16} className="animate-spin" /> : <Send size={16} />}
           </button>

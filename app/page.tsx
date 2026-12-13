@@ -2,7 +2,7 @@
 
 import React, { useState, useEffect } from 'react'
 import Link from 'next/link'
-import { Globe, MapPin, Phone, Star, Sparkles, ShieldCheck, Activity } from 'lucide-react'
+import { Globe, MapPin, Phone, Star, Sparkles, ShieldCheck } from 'lucide-react'
 import { citiesData } from '@/data/cities'
 import { newCities } from '@/data/newCities'
 import LayoutWrapper from '@/components/LayoutWrapper'
@@ -65,14 +65,7 @@ export default function HomePage() {
               </p>
               
               <div className="flex flex-col gap-4 pt-4">
-                {/* Nouveau Bouton Bilan 3D */}
-                <Link href="/bilan-energetique" className="w-full px-6 py-5 bg-[#4a6741] text-[#faf8f5] rounded-2xl font-bold text-lg hover:bg-[#3a5233] transition-all flex items-center justify-center gap-3 shadow-[0_15px_40px_-10px_rgba(74,103,65,0.5)] relative overflow-hidden group">
-                  <div className="absolute inset-0 bg-[#faf8f5]/10 group-hover:translate-x-full transition-transform duration-700 -translate-x-full skew-x-12"></div>
-                  <Activity size={24} className="animate-pulse flex-shrink-0 text-[#c9a962]" />
-                  <span className="text-center sm:text-left leading-tight">Diagnostic 3D gratuit de vos Chakras</span>
-                </Link>
-                
-                {/* Boutons secondaires */}
+                {/* Boutons principaux */}
                 <div className="flex flex-col sm:flex-row gap-4">
                   <Link href="/demande-soin" className="flex-1 px-4 py-4 border border-[#4a6741]/30 bg-[#faf8f5] text-[#4a6741] rounded-2xl font-bold text-base hover:bg-[#4a6741]/10 transition-all flex items-center justify-center gap-2">
                     <Sparkles size={18} />

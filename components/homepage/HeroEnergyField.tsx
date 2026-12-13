@@ -57,11 +57,11 @@ function Particles() {
       <Points ref={ref} positions={positions} stride={3} frustumCulled={false}>
         <PointMaterial
           transparent
-          color="#4a6741"
+          color="#8a63b8"
           size={0.05}
           sizeAttenuation={true}
           depthWrite={false}
-          opacity={0.55}
+          opacity={0.6}
         />
       </Points>
     </group>
@@ -83,9 +83,9 @@ function EtherealGlow() {
     <mesh ref={meshRef}>
       <sphereGeometry args={[2, 32, 32]} />
       <meshBasicMaterial 
-        color="#c9a962" 
+        color="#2f8a85" 
         transparent 
-        opacity={0.25} 
+        opacity={0.3} 
         wireframe
       />
     </mesh>

@@ -239,18 +239,6 @@ export const newCities = [
     ]
   },
   { 
-    slug: 'magnetiseur-geneve',
-    nom: 'Genève',
-    departement: 'Canton de Genève',
-    region: 'Suisse',
-    description: 'Magnétiseur à distance pour la région de Genève : sérénité et rééquilibrage.',
-    seoTitle: 'Magnétiseur Genève (Suisse) | Soin énergétique à distance',
-    seoText: [
-      "Dans l'effervescence intellectuelle et professionnelle de Genève, le stress et le surmenage peuvent rapidement créer des blocages corporels profonds. Jean-François propose un accompagnement énergétique sur mesure, sans que vous n'ayez à franchir la frontière. Son don de magnétisme transcende les distances pour cibler précisément l'origine de vos maux.",
-      "L'efficacité du soin sur photo n'est plus à prouver : l'énergie vitale agit instantanément pour soulager les migraines, les troubles digestifs et les douleurs chroniques. Que vous résidiez près du Lac Léman ou dans le cœur historique, retrouvez une harmonie physique et mentale grâce à un guérisseur authentique et dévoué."
-    ]
-  },
-  { 
     slug: 'magnetiseur-lausanne',
     nom: 'Lausanne',
     departement: 'Canton de Vaud',
@@ -263,18 +251,6 @@ export const newCities = [
     ]
   },
   { 
-    slug: 'magnetiseur-bruxelles',
-    nom: 'Bruxelles',
-    departement: 'Bruxelles-Capitale',
-    region: 'Belgique',
-    description: 'Un magnétiseur reconnu à votre service depuis Bruxelles.',
-    seoTitle: 'Magnétiseur Bruxelles (Belgique) | Soin sur photo et coupeur de feu',
-    seoText: [
-      "Capitale européenne bouillonnante, Bruxelles est une ville où la pression quotidienne est intense. Pour répondre aux besoins des Bruxellois, Jean-François met à disposition son don de guérisseur par le biais de séances à distance. Il n'y a aucune barrière physique pour l'énergie magnétique lorsqu'elle est dirigée avec une intention pure et protectrice.",
-      "Que ce soit pour des problèmes dermatologiques résistants (eczéma, zona) ou pour un épuisement psychologique, l'imposition des mains virtuelle agit au cœur de vos cellules. Recevez ce fluide bienfaisant confortablement installé chez vous, et laissez la résonance énergétique restaurer votre équilibre intérieur."
-    ]
-  },
-  { 
     slug: 'magnetiseur-liege',
     nom: 'Liège',
     departement: 'Province de Liège',
@@ -284,18 +260,6 @@ export const newCities = [
     seoText: [
       "La Cité ardente, Liège, possède une énergie unique, mais ses habitants ne sont pas à l'abri des déséquilibres physiques ou émotionnels. Le magnétisme curatif offre une voie de guérison alternative et complémentaire d'une grande douceur. Jean-François pratique ce don ancestral avec une éthique rigoureuse, en traitant chaque personne de manière holistique.",
       "Le travail sur photographie permet d'établir une connexion vibratoire puissante, supprimant les douleurs articulaires, les lombalgies ou le stress chronique. Retrouvez votre vitalité originelle grâce à une méthode naturelle qui a fait ses preuves depuis des siècles."
-    ]
-  },
-  { 
-    slug: 'magnetiseur-luxembourg',
-    nom: 'Luxembourg',
-    departement: 'Luxembourg',
-    region: 'Grand-Duché',
-    description: 'Rééquilibrage énergétique complet pour les résidents du Luxembourg.',
-    seoTitle: 'Magnétiseur Luxembourg | Guérison et bien-être à distance',
-    seoText: [
-      "Au cœur de l'Europe, le Grand-Duché de Luxembourg concentre une population exigeante à la recherche de soins alternatifs fiables. Le magnétiseur Jean-François répond à cette attente grâce à des protocoles de soins à distance hautement efficaces. Le fluide magnétique ne connaît pas les frontières et agit directement sur vos champs subtils.",
-      "Idéal pour apaiser les brûlures (coupeur de feu), les migraines tenaces ou les états dépressifs, son intervention réaligne vos chakras. Offrez-vous le luxe d'une thérapie énergétique sans contrainte de déplacement, avec des résultats tangibles et durables."
     ]
   },
   { 
@@ -383,18 +347,6 @@ export const newCities = [
     ]
   },
   { 
-    slug: 'magnetiseur-versailles',
-    nom: 'Versailles',
-    departement: 'Yvelines',
-    region: 'Île-de-France',
-    description: 'Excellence du magnétisme curatif pour la ville de Versailles.',
-    seoTitle: 'Magnétiseur Versailles | Guérisseur et toucheur Yvelines',
-    seoText: [
-      "Dans l'écrin majestueux de Versailles, la sérénité n'est pas toujours au rendez-vous face aux défis de la vie moderne. Le stress accumulé peut se cristalliser sous forme de maux de dos, de migraines ou d'insomnies. Jean-François propose un magnétisme curatif à distance d'une efficacité remarquable pour lever ces blocages.",
-      "Le soin énergétique purifie les corps subtils et relance la dynamique d'auto-guérison. De nombreux résidents des Yvelines font appel à ce don traditionnel pour surmonter des passages difficiles, qu'ils soient d'ordre physique ou psychologique, en toute discrétion."
-    ]
-  },
-  { 
     slug: 'magnetiseur-toulon',
     nom: 'Toulon',
     departement: 'Var',
@@ -404,18 +356,6 @@ export const newCities = [
     seoText: [
       "Entre mer et montagne, Toulon offre un cadre de vie magnifique, mais les douleurs articulaires et les coups de fatigue n'épargnent personne. Le magnétisme traditionnel est une réponse holistique qui prend en compte la personne dans sa globalité. L'intervention à distance de Jean-François est une véritable bouffée d'oxygène vibratoire.",
       "En agissant sur les méridiens et les centres d'énergie, il dissipe les stagnations responsables de vos maux. Que vous souffriez d'un zona douloureux ou d'une baisse de moral, le fluide magnétique vient réchauffer, apaiser et guérir vos blessures invisibles."
-    ]
-  },
-  { 
-    slug: 'magnetiseur-annecy',
-    nom: 'Annecy',
-    departement: 'Haute-Savoie',
-    region: 'Auvergne-Rhône-Alpes',
-    description: "Guérisseur magnétiseur pour les habitants d'Annecy.",
-    seoTitle: 'Magnétiseur Annecy | Équilibre et vitalité en Haute-Savoie',
-    seoText: [
-      "L'air pur des montagnes d'Annecy est bénéfique, mais lorsque le corps signale une détresse intérieure (douleur, angoisse, problème de peau), un rééquilibrage énergétique devient essentiel. Grâce au magnétisme sur photo, Jean-François se met au diapason de votre fréquence vibratoire pour extraire les énergies usagées.",
-      "Cette pratique ancestrale, reconnue pour son efficacité sur les brûlures et les inflammations, permet de retrouver une fluidité corporelle. Les Annéciens apprécient la douceur et la puissance de ce soin qui restaure l'harmonie sans aucun déplacement nécessaire."
     ]
   },
   { 
@@ -452,18 +392,6 @@ export const newCities = [
     seoText: [
       "Sous le soleil catalan de Perpignan, la vitalité devrait être au beau fixe. Pourtant, les aléas de la vie créent des failles dans notre bouclier énergétique. Jean-François, guérisseur expérimenté, utilise le magnétisme pour colmater ces brèches et relancer une circulation fluide dans votre corps subtil.",
       "Le soin sur photographie est particulièrement indiqué pour les personnes souffrant de fibromyalgie, de troubles du sommeil ou d'affections cutanées rebelles. Ressentez les bienfaits d'un alignement parfait et d'une purification profonde sans quitter le confort de votre foyer."
-    ]
-  },
-  { 
-    slug: 'magnetiseur-avignon',
-    nom: 'Avignon',
-    departement: 'Vaucluse',
-    region: "Provence-Alpes-Côte d'Azur",
-    description: 'Magnétisme et guérison à distance pour Avignon.',
-    seoTitle: 'Magnétiseur Avignon | Guérisseur et coupeur de feu Vaucluse',
-    seoText: [
-      "La Cité des Papes regorge d'histoire, mais vos propres mémoires corporelles peuvent parfois se transformer en douleurs chroniques. Le magnétisme aide à libérer ces mémoires cellulaires enfouies. Jean-François pratique ce déblocage à distance, en se connectant à votre essence via une photographie récente.",
-      "Ce travail énergétique dissipe les lourdeurs, soulage le dos et le ventre, et agit comme un puissant anti-stress naturel. De nombreux Avignonnais témoignent d'un renouveau total après quelques séances, retrouvant la clarté mentale et l'absence de douleurs physiques."
     ]
   },
   { 
@@ -971,18 +899,6 @@ export const newCities = [
     ]
   }
   ,{ 
-    slug: 'magnetiseur-la-rochelle',
-    nom: 'La Rochelle',
-    departement: 'Charente-Maritime',
-    region: 'Nouvelle-Aquitaine',
-    description: "Soins magnétiques et énergétiques à distance pour les habitants de La Rochelle.",
-    seoTitle: "Magnétiseur La Rochelle (Charente-Maritime) | Guérisseur à distance",
-    seoText: [
-      "Au cœur de la région Nouvelle-Aquitaine, les habitants de La Rochelle sont de plus en plus nombreux à chercher des méthodes naturelles pour se ressourcer. Le don de guérison de Jean-François offre une réponse vibratoire unique.",
-      "Le magnétisme ne connaît ni frontière ni barrière physique. En ciblant les inflammations et les états d'angoisse, le praticien permet à votre organisme de déclencher ses propres mécanismes d'auto-guérison. Rejoignez les nombreuses personnes de la région Nouvelle-Aquitaine qui ont déjà retrouvé l'équilibre grâce au magnétisme traditionnel et protecteur."
-    ]
-  }
-  ,{ 
     slug: 'magnetiseur-saint-maur-des-fosses',
     nom: 'Saint-Maur-des-Fossés',
     departement: 'Val-de-Marne',
@@ -1160,18 +1076,6 @@ export const newCities = [
     seoText: [
       "Que vous habitiez dans le centre historique de Antony ou dans ses alentours en Île-de-France, les bienfaits du magnétisme curatif sont désormais accessibles sans aucun déplacement grâce à l'imposition des mains sur photo.",
       "Le magnétisme ne connaît ni frontière ni barrière physique. En ciblant les inflammations et les états d'angoisse, le praticien permet à votre organisme de déclencher ses propres mécanismes d'auto-guérison. N'attendez plus que les douleurs s'installent. Depuis Antony, confiez vos énergies à un praticien de confiance pour un soulagement durable."
-    ]
-  }
-  ,{ 
-    slug: 'magnetiseur-neuilly-sur-seine',
-    nom: 'Neuilly-sur-Seine',
-    departement: 'Hauts-de-Seine',
-    region: 'Île-de-France',
-    description: "Soins magnétiques et énergétiques à distance pour les habitants de Neuilly-sur-Seine.",
-    seoTitle: "Magnétiseur Neuilly-sur-Seine (Hauts-de-Seine) | Guérisseur à distance",
-    seoText: [
-      "La vie moderne à Neuilly-sur-Seine (Hauts-de-Seine) peut parfois générer un stress profond, affectant tant le corps que l'esprit. C'est ici que le magnétisme traditionnel révèle tout son potentiel.",
-      "Cette méthode ancestrale est particulièrement efficace pour stopper le feu (brûlures, zonas, effets secondaires) et dissiper les douleurs articulaires ou musculaires résistantes aux approches classiques. Faites l'expérience d'un véritable soin énergétique depuis chez vous, à Neuilly-sur-Seine, et renouez avec votre vitalité originelle."
     ]
   }
   ,{ 

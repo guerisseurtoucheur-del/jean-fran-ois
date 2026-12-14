@@ -195,6 +195,9 @@ export default function LayoutWrapper({ children }: LayoutWrapperProps) {
               <Link href="/cgv" className="text-xs text-[#9a918a] hover:text-[#c9a962] transition-colors">
                 CGV
               </Link>
+              <Link href="/politique-de-confidentialite" className="text-xs text-[#9a918a] hover:text-[#c9a962] transition-colors">
+                Confidentialité
+              </Link>
               <a href="https://maps.app.goo.gl/7T8BscaocjerZRNWA" target="_blank" rel="noopener noreferrer" className="text-xs text-[#9a918a] hover:text-[#c9a962] transition-colors">
                 Voir sur Google Maps
               </a>

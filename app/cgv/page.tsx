@@ -185,8 +185,8 @@ export default function CgvPage() {
               Les informations transmises lors de la commande (dont la photo) servent uniquement à réaliser et suivre
               les soins. Elles sont conservées 3 ans après le dernier contact et ne sont jamais cédées à des tiers.
               Le détail de leur traitement et de vos droits figure dans les{' '}
-              <Link href="/mentions-legales" className={linkClass}>
-                mentions légales
+              <Link href="/politique-de-confidentialite" className={linkClass}>
+                politique de confidentialité
               </Link>
               .
             </p>

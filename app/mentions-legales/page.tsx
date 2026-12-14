@@ -11,12 +11,6 @@ export const metadata: Metadata = {
 const PUBLISHER_NAME = 'Jean-François Ousmani'
 const CONTACT_EMAIL = 'contact@jean-francois-magnetiseur.com'
 
-function ToComplete({ children }: { children: React.ReactNode }) {
-  return (
-    <mark className="rounded bg-[#c9a962]/25 px-1 text-[#3d3630]">{children}</mark>
-  )
-}
-
 function Section({ title, children }: { title: string; children: React.ReactNode }) {
   return (
     <section className="flex flex-col gap-4 border-t border-stone-200 pt-10">
@@ -166,7 +160,7 @@ export default function MentionsLegalesPage() {
             </p>
             <p>
               Elles sont conservées pendant une durée maximale de{' '}
-              <ToComplete>[ex. : 3 ans après le dernier contact]</ToComplete> et ne sont jamais cédées ni vendues
+              3 ans après le dernier contact et ne sont jamais cédées ni vendues
               à des tiers.
             </p>
             <p>

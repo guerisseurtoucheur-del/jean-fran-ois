@@ -86,6 +86,7 @@ export default function DemandeSoinPage() {
   const [submitted, setSubmitted] = useState(false)
   const [paymentDone, setPaymentDone] = useState(false)
   const [cgvAccepted, setCgvAccepted] = useState(false)
+  const [cgvAcceptedAt, setCgvAcceptedAt] = useState<string | null>(null)
 
   const selectedForfaitData = forfaitsDistance.find(f => f.id === selectedForfait)
   const selectedTypeData = typeConsultations.find(t => t.id === typeConsultation)
@@ -97,6 +98,7 @@ export default function DemandeSoinPage() {
 
   const handlePayment = () => {
     if (selectedForfaitData && cgvAccepted) {
+      setCgvAcceptedAt(new Date().toISOString())
       window.open(`https://paypal.me/magnetiseur61/${selectedForfaitData.prix}EUR`, '_blank')
       setPaymentDone(true)
       setStep(2)
@@ -124,6 +126,9 @@ export default function DemandeSoinPage() {
       if (typeConsultation === 'distance') {
         formDataToSend.append('forfait', selectedForfaitData?.nom || '')
         formDataToSend.append('montant', String(selectedForfaitData?.prix || 0))
+        if (cgvAcceptedAt) {
+          formDataToSend.append('cgvAcceptedAt', cgvAcceptedAt)
+        }
       } else {
         formDataToSend.append('forfait', 'Don libre')
         formDataToSend.append('montant', '0')

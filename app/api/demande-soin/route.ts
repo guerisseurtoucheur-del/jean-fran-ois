@@ -12,6 +12,38 @@ export async function POST(request: NextRequest) {
     const probleme = formData.get('probleme') as string
     const details = formData.get('details') as string
     const photo = formData.get('photo') as File | null
+    const forfait = (formData.get('forfait') as string) || ''
+    const montant = (formData.get('montant') as string) || ''
+    const cgvAcceptedAtRaw = formData.get('cgvAcceptedAt')
+
+    const cgvAcceptedDate =
+      typeof cgvAcceptedAtRaw === 'string' && cgvAcceptedAtRaw.length <= 40
+        ? new Date(cgvAcceptedAtRaw)
+        : null
+    const cgvAccepted = !!cgvAcceptedDate && !Number.isNaN(cgvAcceptedDate.getTime())
+    const cgvAcceptedLabel = cgvAccepted
+      ? cgvAcceptedDate!.toLocaleString('fr-FR', {
+          timeZone: 'Europe/Paris',
+          day: '2-digit',
+          month: '2-digit',
+          year: 'numeric',
+          hour: '2-digit',
+          minute: '2-digit',
+          second: '2-digit',
+        })
+      : ''
+    const clientIp =
+      request.headers.get('x-forwarded-for')?.split(',')[0].trim() ||
+      request.headers.get('x-real-ip') ||
+      'inconnue'
+    const cgvText = cgvAccepted
+      ? `CGV acceptees le ${cgvAcceptedLabel} (heure de Paris)`
+      : 'Non applicable (pas de paiement en ligne)'
+    const cgvDetails = cgvAccepted
+      ? `Formule: ${forfait} - ${montant} EUR
+Renonciation au droit de retractation: acceptee (soin commence avant la fin du delai de 14 jours)
+Adresse IP: ${clientIp}`
+      : ''
 
     // Convert photo to base64 if present
     let photoBase64 = ''
@@ -58,6 +90,11 @@ ${details || 'Aucun detail supplementaire'}
 PHOTO
 -----
 ${photo ? 'Photo jointe: ' + photoName : 'Aucune photo jointe'}
+
+CONDITIONS GENERALES DE VENTE
+-----------------------------
+${cgvText}
+${cgvDetails}
 
 =====================================
 Jean-Francois Magnetiseur Guerisseur
@@ -113,6 +150,17 @@ Jean-Francois Magnetiseur Guerisseur
       <div class="section">
         <div class="section-title">Photo</div>
         <p>${photo ? 'Photo jointe au mail: ' + photoName : 'Aucune photo jointe'}</p>
+      </div>
+      <div class="section">
+        <div class="section-title">Conditions Generales de Vente</div>
+        ${
+          cgvAccepted
+            ? `<div class="field"><span class="label">Acceptation:</span><span class="value">Oui, le ${cgvAcceptedLabel} (heure de Paris)</span></div>
+        <div class="field"><span class="label">Formule:</span><span class="value">${forfait} - ${montant} EUR</span></div>
+        <div class="field"><span class="label">Retractation:</span><span class="value">Renonciation acceptee (soin commence avant 14 jours)</span></div>
+        <div class="field"><span class="label">Adresse IP:</span><span class="value">${clientIp}</span></div>`
+            : '<p>Non applicable (pas de paiement en ligne)</p>'
+        }
       </div>
     </div>
     <div class="footer">

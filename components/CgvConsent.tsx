@@ -10,7 +10,12 @@ interface CgvConsentProps {
 
 export default function CgvConsent({ checked, onChange, id = 'cgv-consent' }: CgvConsentProps) {
   return (
-    <div className="mb-5 rounded-2xl border border-stone-200 bg-stone-50 p-4">
+    <div className="mb-5 flex flex-col gap-3">
+      <p className="rounded-2xl border border-[#c9a962]/50 bg-[#c9a962]/10 p-4 text-sm leading-relaxed text-[#3d3630]">
+        <strong className="font-semibold">Important : </strong>
+        le magnétisme est une pratique complémentaire qui ne remplace en aucun cas un avis, un diagnostic ou un traitement médical. Consultez toujours votre médecin et ne stoppez jamais un traitement en cours.
+      </p>
+    <div className="rounded-2xl border border-stone-200 bg-stone-50 p-4">
       <div className="flex items-start gap-3">
         <input
           id={id}
@@ -35,6 +40,7 @@ export default function CgvConsent({ checked, onChange, id = 'cgv-consent' }: Cg
           }
         </label>
       </div>
+    </div>
     </div>
   )
 }

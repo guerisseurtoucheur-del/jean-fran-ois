@@ -188,9 +188,14 @@ export default function LayoutWrapper({ children }: LayoutWrapperProps) {
               <p className="text-[#9a918a] text-xs">2024 Jean-Francois Magnetiseur. Tous droits reserves.</p>
               <p className="text-[#9a918a] text-xs mt-1">SIRET : 344 616 412 00062 | TVA : FR6534461641200062</p>
             </div>
-            <a href="https://maps.app.goo.gl/7T8BscaocjerZRNWA" target="_blank" rel="noopener noreferrer" className="text-xs text-[#9a918a] hover:text-[#c9a962] transition-colors">
-              Voir sur Google Maps
-            </a>
+            <div className="flex items-center gap-6">
+              <Link href="/mentions-legales" className="text-xs text-[#9a918a] hover:text-[#c9a962] transition-colors">
+                Mentions légales
+              </Link>
+              <a href="https://maps.app.goo.gl/7T8BscaocjerZRNWA" target="_blank" rel="noopener noreferrer" className="text-xs text-[#9a918a] hover:text-[#c9a962] transition-colors">
+                Voir sur Google Maps
+              </a>
+            </div>
           </div>
         </div>
       </footer>

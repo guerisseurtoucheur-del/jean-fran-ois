@@ -186,7 +186,7 @@ export default function LayoutWrapper({ children }: LayoutWrapperProps) {
           <div className="mt-8 pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4">
             <div className="text-center md:text-left">
               <p className="text-[#9a918a] text-xs">2024 Jean-Francois Magnetiseur. Tous droits reserves.</p>
-              <p className="text-[#9a918a] text-xs mt-1">SIRET : 344 616 412 00062 | TVA : FR6534461641200062</p>
+              <p className="text-[#9a918a] text-xs mt-1">SIRET : 344 616 412 00062 | TVA : FR65 344616412</p>
             </div>
             <div className="flex items-center gap-6">
               <Link href="/mentions-legales" className="text-xs text-[#9a918a] hover:text-[#c9a962] transition-colors">

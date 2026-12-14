@@ -128,7 +128,7 @@ export default function MagnetiseurStressPage() {
         {/* Footer */}
         <footer className="py-8 bg-stone-950 text-stone-500">
           <div className="max-w-7xl mx-auto px-6 text-center">
-            <p className="text-xs">SIRET : 344 616 412 00062 | TVA intracommunautaire : FR6534461641200062</p>
+            <p className="text-xs">SIRET : 344 616 412 00062 | TVA intracommunautaire : FR65 344616412</p>
           </div>
         </footer>
       </div>

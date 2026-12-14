@@ -289,7 +289,7 @@ export default function ToucheurPage() {
 
         <footer className="py-8 bg-[#3d3630] text-[#faf8f5]/70">
           <p className="max-w-7xl mx-auto px-6 text-center text-xs">
-            SIRET : 344 616 412 00062 | TVA intracommunautaire : FR6534461641200062
+            SIRET : 344 616 412 00062 | TVA intracommunautaire : FR65 344616412
           </p>
         </footer>
       </main>

@@ -179,18 +179,35 @@ export default function LayoutWrapper({ children }: LayoutWrapperProps) {
             </div>
           </div>
           
-          <p className="mt-16 text-center text-sm leading-relaxed text-[#c9c1b8] max-w-3xl mx-auto">
-            Le magnétisme est une pratique complémentaire qui ne remplace en aucun cas un avis, un diagnostic ou un traitement médical. Consultez toujours votre médecin avant de prendre rendez-vous et ne stoppez jamais un traitement en cours.
-          </p>
+          <aside
+            aria-label="Avertissement santé"
+            className="mt-16 mx-auto flex max-w-3xl flex-col gap-2 rounded-2xl border border-[#c9a962]/40 bg-white/5 px-6 py-5 text-center"
+          >
+            <p className="text-xs font-semibold uppercase tracking-widest text-[#c9a962]">Important</p>
+            <p className="text-base leading-relaxed text-[#ede7df]">
+              Le magnétisme est une pratique complémentaire qui ne remplace en aucun cas un avis, un diagnostic ou un traitement médical. Consultez toujours votre médecin avant de prendre rendez-vous et ne stoppez jamais un traitement en cours.
+            </p>
+          </aside>
 
           <div className="mt-8 pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4">
             <div className="text-center md:text-left">
               <p className="text-[#9a918a] text-xs">2024 Jean-Francois Magnetiseur. Tous droits reserves.</p>
-              <p className="text-[#9a918a] text-xs mt-1">SIRET : 344 616 412 00062 | TVA : FR6534461641200062</p>
+              <p className="text-[#9a918a] text-xs mt-1">SIRET : 344 616 412 00062 | TVA : FR65 344616412</p>
             </div>
-            <a href="https://maps.app.goo.gl/7T8BscaocjerZRNWA" target="_blank" rel="noopener noreferrer" className="text-xs text-[#9a918a] hover:text-[#c9a962] transition-colors">
-              Voir sur Google Maps
-            </a>
+            <div className="flex items-center gap-6">
+              <Link href="/mentions-legales" className="text-xs text-[#9a918a] hover:text-[#c9a962] transition-colors">
+                Mentions légales
+              </Link>
+              <Link href="/cgv" className="text-xs text-[#9a918a] hover:text-[#c9a962] transition-colors">
+                CGV
+              </Link>
+              <Link href="/politique-de-confidentialite" className="text-xs text-[#9a918a] hover:text-[#c9a962] transition-colors">
+                Confidentialité
+              </Link>
+              <a href="https://maps.app.goo.gl/7T8BscaocjerZRNWA" target="_blank" rel="noopener noreferrer" className="text-xs text-[#9a918a] hover:text-[#c9a962] transition-colors">
+                Voir sur Google Maps
+              </a>
+            </div>
           </div>
         </div>
       </footer>

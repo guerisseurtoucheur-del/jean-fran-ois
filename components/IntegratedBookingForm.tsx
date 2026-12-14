@@ -5,6 +5,7 @@ import { Upload, Send, CheckCircle, User, Mail, Phone, FileText, Sparkles, Star,
 import LayoutWrapper from '@/components/LayoutWrapper'
 import Link from 'next/link'
 import { useRouter } from 'next/navigation'
+import CgvConsent from '@/components/CgvConsent'
 
 const typeConsultations = [
   {
@@ -84,6 +85,8 @@ export default function IntegratedBookingForm({ cityName = "" }: { cityName?: st
   const [photo, setPhoto] = useState<File | null>(null)
   const [submitted, setSubmitted] = useState(false)
   const [paymentDone, setPaymentDone] = useState(false)
+  const [cgvAccepted, setCgvAccepted] = useState(false)
+  const [cgvAcceptedAt, setCgvAcceptedAt] = useState<string | null>(null)
 
   const selectedForfaitData = forfaitsDistance.find(f => f.id === selectedForfait)
   const selectedTypeData = typeConsultations.find(t => t.id === typeConsultation)
@@ -94,7 +97,8 @@ export default function IntegratedBookingForm({ cityName = "" }: { cityName?: st
   }
 
   const handlePayment = () => {
-    if (selectedForfaitData) {
+    if (selectedForfaitData && cgvAccepted) {
+      setCgvAcceptedAt(new Date().toISOString())
       window.open(`https://paypal.me/magnetiseur61/${selectedForfaitData.prix}EUR`, '_blank')
       setPaymentDone(true)
       setStep(2)
@@ -122,6 +126,9 @@ export default function IntegratedBookingForm({ cityName = "" }: { cityName?: st
       if (typeConsultation === 'distance') {
         formDataToSend.append('forfait', selectedForfaitData?.nom || '')
         formDataToSend.append('montant', String(selectedForfaitData?.prix || 0))
+        if (cgvAcceptedAt) {
+          formDataToSend.append('cgvAcceptedAt', cgvAcceptedAt)
+        }
       } else {
         formDataToSend.append('forfait', 'Don libre')
         formDataToSend.append('montant', '0')
@@ -326,9 +333,12 @@ export default function IntegratedBookingForm({ cityName = "" }: { cityName?: st
                 </div>
               </div>
 
+              <CgvConsent id="cgv-consent-integrated" checked={cgvAccepted} onChange={setCgvAccepted} />
+
               <button
                 onClick={handlePayment}
-                className="w-full py-4 bg-[#0070ba] text-white rounded-2xl font-bold text-lg hover:bg-[#005ea6] transition-all flex flex-col items-center justify-center gap-1"
+                disabled={!cgvAccepted}
+                className="w-full py-4 bg-[#0070ba] text-white rounded-2xl font-bold text-lg hover:bg-[#005ea6] transition-all flex flex-col items-center justify-center gap-1 disabled:cursor-not-allowed disabled:opacity-50 disabled:hover:bg-[#0070ba]"
               >
                 <div className="flex items-center gap-3">
                   Payer {selectedForfaitData?.prix} EUR

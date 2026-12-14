@@ -7,18 +7,14 @@ import { citiesData } from '@/data/cities'
 import { newCities } from '@/data/newCities'
 import LayoutWrapper from '@/components/LayoutWrapper'
 import HeroEnergyField from '@/components/homepage/HeroEnergyField'
+import { useRelievedCount } from '@/lib/relieved-count'
 
 export default function HomePage() {
-  const [relievedCount, setRelievedCount] = useState(6500)
+  const relievedCount = useRelievedCount()
   const [monthlyCount, setMonthlyCount] = useState(45)
 
   useEffect(() => {
-    const startDate = new Date('2024-01-01')
     const today = new Date()
-    const diffTime = Math.abs(today.getTime() - startDate.getTime())
-    const diffWeeks = Math.floor(diffTime / (1000 * 60 * 60 * 24 * 7))
-    setRelievedCount(6450 + (diffWeeks * 6))
-
     const dayOfMonth = today.getDate()
     setMonthlyCount(Math.floor(dayOfMonth * 3.5))
   }, [])

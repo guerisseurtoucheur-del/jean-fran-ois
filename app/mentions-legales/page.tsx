@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/mentions-legales' },
 }
 
-const PUBLISHER_NAME = 'Jean-François [Nom de famille]'
+const PUBLISHER_NAME = 'Jean-François Ousmani'
 const CONTACT_EMAIL = 'contact@jean-francois-magnetiseur.com'
 
 function ToComplete({ children }: { children: React.ReactNode }) {
@@ -54,7 +54,7 @@ export default function MentionsLegalesPage() {
               Mentions légales
             </h1>
             <p className="text-sm text-[#9a918a]">
-              En vigueur au <ToComplete>[date de mise en ligne]</ToComplete>
+              En vigueur au 11 septembre 2024
             </p>
             <p className="text-base leading-relaxed text-[#5c544d] text-pretty">
               Conformément aux dispositions de la loi n° 2004-575 du 21 juin 2004 pour la confiance dans
@@ -66,7 +66,7 @@ export default function MentionsLegalesPage() {
           <Section title="1. Éditeur du site">
             <InfoList
               items={[
-                { label: 'Nom et prénom', value: <ToComplete>{PUBLISHER_NAME}</ToComplete> },
+                { label: 'Nom et prénom', value: PUBLISHER_NAME },
                 {
                   label: 'Statut',
                   value: 'Entrepreneur individuel — magnétiseur, praticien en bien-être',
@@ -95,7 +95,7 @@ export default function MentionsLegalesPage() {
                 },
                 {
                   label: 'Directeur de la publication',
-                  value: <ToComplete>{PUBLISHER_NAME}</ToComplete>,
+                  value: PUBLISHER_NAME,
                 },
               ]}
             />
@@ -142,13 +142,11 @@ export default function MentionsLegalesPage() {
               résolu directement avec l&apos;éditeur, tout client particulier a le droit de recourir gratuitement
               à un médiateur de la consommation en vue de la résolution amiable du litige.
             </p>
-            <InfoList
-              items={[
-                { label: 'Médiateur désigné', value: <ToComplete>[Nom du médiateur]</ToComplete> },
-                { label: 'Site internet', value: <ToComplete>[Site du médiateur]</ToComplete> },
-                { label: 'Adresse postale', value: <ToComplete>[Adresse du médiateur]</ToComplete> },
-              ]}
-            />
+            <p>
+              Avant toute démarche de médiation, le client est invité à adresser sa réclamation par écrit à
+              l&apos;éditeur, à l&apos;adresse e-mail ou postale indiquée ci-dessus, afin de rechercher une
+              solution amiable.
+            </p>
           </Section>
 
           <Section title="5. Propriété intellectuelle">

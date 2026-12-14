@@ -4,8 +4,11 @@ import React from 'react'
 import Link from 'next/link'
 import { Phone, Heart, Sparkles, MapPin, Clock, Award, Users, Star, CheckCircle } from 'lucide-react'
 import LayoutWrapper from '@/components/LayoutWrapper'
+import { useRelievedCount } from '@/lib/relieved-count'
 
 export default function QuiSuisJePage() {
+  const relievedCount = useRelievedCount()
+
   return (
     <LayoutWrapper>
       <div className="page-fade">
@@ -54,7 +57,7 @@ export default function QuiSuisJePage() {
                   </div>
                   <div className="flex items-center gap-2 px-4 py-2 bg-white rounded-full border border-[#4a6741]/20">
                     <Users size={16} className="text-[#4a6741]" />
-                    <span className="text-sm font-medium text-[#3d3630]">+6500 personnes aidees</span>
+                    <span className="text-sm font-medium text-[#3d3630]">+{relievedCount} personnes aidees</span>
                   </div>
                 </div>
 
@@ -108,7 +111,7 @@ export default function QuiSuisJePage() {
 
               <div className="relative pl-8 border-l-4 border-[#c9a962]">
                 <div className="absolute -left-3 top-0 w-6 h-6 bg-[#c9a962] rounded-full"></div>
-                <h3 className="text-xl font-serif font-bold text-[#3d3630] mb-3">Aujourd&apos;hui : plus de 6500 personnes soulagees</h3>
+                <h3 className="text-xl font-serif font-bold text-[#3d3630] mb-3">Aujourd&apos;hui : plus de {relievedCount} personnes soulagees</h3>
                 <p className="text-[#6b6259] leading-relaxed">
                   Chaque jour, je recois des demandes de partout en France. Zona, brulures, eczema, douleurs chroniques... Je traite chaque personne avec le meme engagement. Mon objectif reste le meme qu&apos;au premier jour : soulager ceux qui souffrent.
                 </p>
@@ -202,7 +205,7 @@ export default function QuiSuisJePage() {
                     <Heart size={32} fill="currentColor" />
                   </div>
                   <div>
-                    <div className="text-4xl font-serif font-bold">+6500</div>
+                    <div className="text-4xl font-serif font-bold">+{relievedCount}</div>
                     <div className="text-sm opacity-80">personnes soulagees</div>
                   </div>
                 </div>

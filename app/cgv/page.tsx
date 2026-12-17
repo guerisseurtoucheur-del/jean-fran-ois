@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/cgv' },
 }
 
-const SELLER_NAME = 'Jean-François Ousmani'
+const SELLER_NAME = 'Jean-François Moron'
 const CONTACT_EMAIL = 'contact@jean-francois-magnetiseur.com'
 
 const OFFERS = [

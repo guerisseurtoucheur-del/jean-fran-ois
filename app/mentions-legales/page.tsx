@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/mentions-legales' },
 }
 
-const PUBLISHER_NAME = 'Jean-François Ousmani'
+const PUBLISHER_NAME = 'Jean-François Moron'
 const CONTACT_EMAIL = 'contact@jean-francois-magnetiseur.com'
 
 function Section({ title, children }: { title: string; children: React.ReactNode }) {

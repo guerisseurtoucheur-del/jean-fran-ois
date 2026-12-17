@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/politique-de-confidentialite' },
 }
 
-const CONTROLLER_NAME = 'Jean-François Ousmani'
+const CONTROLLER_NAME = 'Jean-François Moron'
 const CONTACT_EMAIL = 'contact@jean-francois-magnetiseur.com'
 
 const PROCESSINGS = [

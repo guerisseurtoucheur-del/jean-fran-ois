@@ -1,24 +1,14 @@
 'use client'
 
-import React, { useState, useEffect } from 'react'
+import React from 'react'
 import Link from 'next/link'
 import { Globe, MapPin, Phone, Star, Sparkles, ShieldCheck } from 'lucide-react'
 import { citiesData } from '@/data/cities'
 import { newCities } from '@/data/newCities'
 import LayoutWrapper from '@/components/LayoutWrapper'
 import HeroEnergyField from '@/components/homepage/HeroEnergyField'
-import { useRelievedCount } from '@/lib/relieved-count'
 
 export default function HomePage() {
-  const relievedCount = useRelievedCount()
-  const [monthlyCount, setMonthlyCount] = useState(45)
-
-  useEffect(() => {
-    const today = new Date()
-    const dayOfMonth = today.getDate()
-    setMonthlyCount(Math.floor(dayOfMonth * 3.5))
-  }, [])
-
   return (
     <LayoutWrapper>
       <div className="bg-[#faf8f5] text-[#3d3630] selection:bg-[#4a6741] selection:text-[#faf8f5]">
@@ -105,18 +95,10 @@ export default function HomePage() {
         {/* TRUST / COUNTERS SECTION */}
         <section className="py-20 relative z-10 bg-[#f5f0e8]">
           <div className="max-w-7xl mx-auto px-6">
-            <div className="grid md:grid-cols-3 gap-8">
-              <div className="p-8 rounded-3xl bg-[#faf8f5] border border-[#4a6741]/10 text-center space-y-4">
-                <div className="text-4xl font-serif font-bold text-[#4a6741]">{relievedCount}+</div>
-                <div className="text-[#6b6259] text-sm font-medium uppercase tracking-widest">Personnes soulagées</div>
-              </div>
-              <div className="p-8 rounded-3xl bg-[#faf8f5] border border-[#4a6741]/10 text-center space-y-4">
+            <div className="flex justify-center">
+              <div className="w-full max-w-md p-8 rounded-3xl bg-[#faf8f5] border border-[#4a6741]/10 text-center space-y-4">
                 <div className="text-4xl font-serif font-bold text-[#4a6741]">20 ans</div>
                 <div className="text-[#6b6259] text-sm font-medium uppercase tracking-widest">D'expérience & de pratique</div>
-              </div>
-              <div className="p-8 rounded-3xl bg-[#faf8f5] border border-[#4a6741]/10 text-center space-y-4">
-                <div className="text-4xl font-serif font-bold text-[#4a6741]">~{monthlyCount}</div>
-                <div className="text-[#6b6259] text-sm font-medium uppercase tracking-widest">Soins à distance ce mois-ci</div>
               </div>
             </div>
           </div>
